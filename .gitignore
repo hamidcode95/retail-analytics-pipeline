@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+venv/
+.env
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+
+# Data files
+data/raw/
+data/processed/
+
+# Reports
+reports/*
+!reports/summary_report.md
+!reports/charts/
+!reports/charts/**
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
